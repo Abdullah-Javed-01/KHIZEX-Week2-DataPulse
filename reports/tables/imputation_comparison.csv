@@ -1,0 +1,4 @@
+strategy,missing_values_filled,observed_mean,imputed_mean,observed_median,imputed_median,observed_std,imputed_std,observed_skewness,imputed_skewness,ks_statistic,ks_p_value
+Median,1683,2.1527,1.8,1.8,1.8,1.4533,0.0,1.3698,-1.0009,0.4927,0.0
+Forward Fill,1683,2.1527,1.7605,1.8,1.2,1.4533,1.502,1.3698,1.6689,0.2235,0.0
+KNN,1683,2.1527,2.4848,1.8,2.24,1.4533,1.3994,1.3698,0.8295,0.1354,0.0

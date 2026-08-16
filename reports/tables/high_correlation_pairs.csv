@@ -1,0 +1,34 @@
+feature_1,feature_2,correlation_r,absolute_r,direction,strength,pairwise_observations,pairwise_percentage,reliability_note
+C6H6(GT),PT08.S2(NMHC),0.982,0.982,positive,very strong,8991,96.09,Based on most available records.
+CO(GT),C6H6(GT),0.9311,0.9311,positive,very strong,7344,78.49,Moderate missing-data caution.
+CO(GT),PT08.S2(NMHC),0.9155,0.9155,positive,very strong,7344,78.49,Moderate missing-data caution.
+NMHC(GT),C6H6(GT),0.9026,0.9026,positive,very strong,887,9.48,CAUTION: correlation is based on less than 50% of the dataset.
+PT08.S1(CO),PT08.S5(O3),0.8993,0.8993,positive,strong,8991,96.09,Based on most available records.
+PT08.S1(CO),PT08.S2(NMHC),0.893,0.893,positive,strong,8991,96.09,Based on most available records.
+CO(GT),NMHC(GT),0.8897,0.8897,positive,strong,890,9.51,CAUTION: correlation is based on less than 50% of the dataset.
+PT08.S1(CO),C6H6(GT),0.8838,0.8838,positive,strong,8991,96.09,Based on most available records.
+PT08.S2(NMHC),PT08.S5(O3),0.8806,0.8806,positive,strong,8991,96.09,Based on most available records.
+CO(GT),PT08.S1(CO),0.8793,0.8793,positive,strong,7344,78.49,Moderate missing-data caution.
+NMHC(GT),PT08.S2(NMHC),0.8777,0.8777,positive,strong,887,9.48,CAUTION: correlation is based on less than 50% of the dataset.
+C6H6(GT),PT08.S5(O3),0.8657,0.8657,positive,strong,8991,96.09,Based on most available records.
+CO(GT),PT08.S5(O3),0.8542,0.8542,positive,strong,7344,78.49,Moderate missing-data caution.
+NMHC(GT),PT08.S4(NO2),0.8533,0.8533,positive,strong,887,9.48,CAUTION: correlation is based on less than 50% of the dataset.
+NMHC(GT),NOx(GT),0.8127,0.8127,positive,strong,877,9.37,CAUTION: correlation is based on less than 50% of the dataset.
+PT08.S2(NMHC),PT08.S3(NOx),-0.7967,0.7967,negative,strong,8991,96.09,Based on most available records.
+PT08.S3(NOx),PT08.S5(O3),-0.7966,0.7966,negative,strong,8991,96.09,Based on most available records.
+CO(GT),NOx(GT),0.795,0.795,positive,strong,7261,77.6,Moderate missing-data caution.
+PT08.S1(CO),NMHC(GT),0.7907,0.7907,positive,strong,887,9.48,CAUTION: correlation is based on less than 50% of the dataset.
+NOx(GT),PT08.S5(O3),0.787,0.787,positive,strong,7396,79.04,Moderate missing-data caution.
+PT08.S2(NMHC),PT08.S4(NO2),0.7773,0.7773,positive,strong,8991,96.09,Based on most available records.
+PT08.S1(CO),PT08.S3(NOx),-0.7719,0.7719,negative,strong,8991,96.09,Based on most available records.
+NMHC(GT),PT08.S3(NOx),-0.7711,0.7711,negative,strong,887,9.48,CAUTION: correlation is based on less than 50% of the dataset.
+NMHC(GT),PT08.S5(O3),0.7667,0.7667,positive,strong,887,9.48,CAUTION: correlation is based on less than 50% of the dataset.
+C6H6(GT),PT08.S4(NO2),0.7657,0.7657,positive,strong,8991,96.09,Based on most available records.
+NOx(GT),NO2(GT),0.7631,0.7631,positive,strong,7715,82.45,Based on most available records.
+C6H6(GT),PT08.S3(NOx),-0.7357,0.7357,negative,strong,8991,96.09,Based on most available records.
+NMHC(GT),NO2(GT),0.7312,0.7312,positive,strong,877,9.37,CAUTION: correlation is based on less than 50% of the dataset.
+C6H6(GT),NOx(GT),0.7188,0.7188,positive,strong,7396,79.04,Moderate missing-data caution.
+PT08.S1(CO),NOx(GT),0.7137,0.7137,positive,strong,7396,79.04,Moderate missing-data caution.
+NO2(GT),PT08.S5(O3),0.7081,0.7081,positive,strong,7393,79.01,Moderate missing-data caution.
+PT08.S2(NMHC),NOx(GT),0.7044,0.7044,positive,strong,7396,79.04,Moderate missing-data caution.
+CO(GT),PT08.S3(NOx),-0.7034,0.7034,negative,strong,7344,78.49,Moderate missing-data caution.

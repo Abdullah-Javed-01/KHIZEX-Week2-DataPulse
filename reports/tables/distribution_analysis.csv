@@ -1,0 +1,15 @@
+column,observed_count,missing_count,skewness,kurtosis,distribution_shape
+CO(GT),7674,1683,1.3698,2.6678,right-skewed
+PT08.S1(CO),8991,366,0.7559,0.3351,right-skewed
+NMHC(GT),914,8443,1.557,2.2703,right-skewed
+C6H6(GT),8991,366,1.3615,2.4887,right-skewed
+PT08.S2(NMHC),8991,366,0.5616,0.0632,right-skewed
+NOx(GT),7718,1639,1.7158,3.4021,right-skewed
+PT08.S3(NOx),8991,366,1.1017,2.6776,right-skewed
+NO2(GT),7715,1642,0.6217,0.465,right-skewed
+PT08.S4(NO2),8991,366,0.2054,0.078,approximately normal/symmetric
+PT08.S5(O3),8991,366,0.6279,0.0786,right-skewed
+T,8991,366,0.3094,-0.4563,approximately normal/symmetric
+RH,8991,366,-0.0379,-0.8184,approximately normal/symmetric
+AH,8991,366,0.2514,-0.5601,approximately normal/symmetric
+hour,9357,0,0.0005,-1.2043,approximately uniform
